@@ -1,0 +1,18 @@
+# Dependency and build output
+**/node_modules/
+frontend/build/
+backend/target/
+
+# Local configuration and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+**/application-local.properties
+
+# Editor and runtime files
+.vscode/
+**/.vscode/
+*.log
+*.class
